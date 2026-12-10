@@ -4,9 +4,9 @@ import { buildCalloutBlock } from './callout';
 
 describe('buildCalloutBlock', () => {
 	it('builds a callout from a single paragraph', () => {
-		const result = buildCalloutBlock('Hello world', 'note', 'Greeting');
+		const result = buildCalloutBlock('Hello world', 'Note', 'Greeting');
 
-		expect(result).toBe('> [!note] Greeting\n> Hello world');
+		expect(result).toBe('> [!Note] Greeting\n> Hello world');
 	});
 
 	it('prefixes every paragraph and turns blank lines into bare quote lines', () => {
@@ -63,7 +63,7 @@ describe('buildCalloutBlock', () => {
 	it('falls back to the note type when the type is empty', () => {
 		const result = buildCalloutBlock('Body', '  ');
 
-		expect(result).toBe('> [!note]\n> Body');
+		expect(result).toBe('> [!Note]\n> Body');
 	});
 
 	it('returns only the header when the text is empty', () => {

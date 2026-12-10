@@ -1,4 +1,4 @@
-const DEFAULT_CALLOUT_TYPE = 'note';
+const DEFAULT_CALLOUT_TYPE = 'Note';
 
 /**
  * Build a callout block from pasted text.

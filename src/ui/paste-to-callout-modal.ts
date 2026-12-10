@@ -156,9 +156,11 @@ export class PasteToCalloutModal extends Modal {
 	private resolveInitialType(lastType: string): string {
 		const trimmed = lastType.trim();
 		if (trimmed.length === 0 || /^\[!/.test(trimmed)) {
-			return 'note';
+			return 'Note';
 		}
-		return trimmed;
+		return BUILT_IN_CALLOUT_TYPES.find(
+			(type) => type.toLowerCase() === trimmed.toLowerCase(),
+		) ?? trimmed;
 	}
 }
 

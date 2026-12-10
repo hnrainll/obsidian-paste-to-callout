@@ -4,5 +4,5 @@ export interface PasteToCalloutSettings {
 }
 
 export const DEFAULT_SETTINGS: PasteToCalloutSettings = {
-	lastCalloutType: 'note',
+	lastCalloutType: 'Note',
 };
